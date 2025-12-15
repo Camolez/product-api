@@ -319,5 +319,3 @@ O projeto foi desenvolvido seguindo padrões consolidados da indústria e boas p
 
 - **Migrações Versionadas**  
   Flyway para evolução segura do schema do banco.
-
-Essas práticas tornam o código robusto, seguro e pronto para evolução futura em produção.
